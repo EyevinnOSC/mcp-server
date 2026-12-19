@@ -2,11 +2,11 @@
 
 > **This repository is deprecated.** The OSC MCP server is now available as a **Custom Connector** using streamable HTTP with OAuth. No local installation required.
 >
-> **Please use the new MCP endpoint instead: [https://www.osaas.io/mcp](https://www.osaas.io/mcp)**
+> **Please use Liivo Cloud instead: connect your AI client at [https://www.liivo.ai/connect.html](https://www.liivo.ai/connect.html) (MCP endpoint https://my.liivo.ai/mcp)**
 
 ---
 
-This package (`@osaas/mcp-server`) is no longer maintained. All functionality has been replaced by the remote Custom Connector available at [osaas.io/mcp](https://www.osaas.io/mcp).
+This package (`@osaas/mcp-server`) is no longer maintained. All functionality has been replaced by the remote Custom Connector of Liivo Cloud, see [www.liivo.ai/connect.html](https://www.liivo.ai/connect.html).
 
 ## License
 
